@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="A modern landing page for a creative digital studio.">
+  <meta name="theme-color" content="#101522">
+  <title>Northstar — Make Your Next Move</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body>
+  <header class="header">
+    <nav class="nav container" aria-label="Main navigation">
+      <a href="#home" class="logo"><span class="logo-icon">N</span> northstar<span class="dot">.</span></a>
+      <button class="menu-btn" id="menuBtn" aria-label="Toggle navigation" aria-expanded="false"><i data-lucide="menu"></i></button>
+      <div class="nav-links" id="navLinks">
+        <a href="#home">Home</a><a href="#about">About</a><a href="#services">Services</a><a href="#contact" class="nav-contact">Let's talk <i data-lucide="arrow-up-right"></i></a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero container" id="home">
+      <div class="hero-content reveal">
+        <div class="pill"><span></span> YOUR NEXT CHAPTER STARTS HERE</div>
+        <h1>Big ideas.<br><em>Beautifully</em> brought to life.</h1>
+        <p class="hero-copy">We help ambitious people and growing brands turn good ideas into meaningful digital experiences.</p>
+        <div class="hero-buttons">
+          <a class="btn btn-primary" href="#contact">Start a project <i data-lucide="arrow-up-right"></i></a>
+          <a class="btn btn-secondary" href="#services">Explore what we do <i data-lucide="arrow-down"></i></a>
+        </div>
+        <div class="hero-proof"><div class="proof-avatars"><span>A</span><span>M</span><span>+</span></div><p><strong>Ideas deserve momentum.</strong><br>Let's make yours happen.</p></div>
+      </div>
+      <div class="hero-art reveal" aria-label="Abstract creative shapes">
+        <div class="art-glow"></div><div class="shape shape-back"></div><div class="shape shape-front"><span>MAKE<br>IT<br>MATTER<span class="shape-star">✳</span></span></div>
+        <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+        <div class="art-label label-top"><i data-lucide="sparkles"></i> Creative thinking</div>
+        <div class="art-label label-bottom"><i data-lucide="move-up-right"></i> Forward, always</div>
+      </div>
+      <a href="#about" class="scroll-down"><span></span> SCROLL TO DISCOVER</a>
+    </section>
+
+    <section class="intro-section section" id="about">
+      <div class="container intro-grid">
+        <div class="section-label reveal"><span>01 / WHO WE ARE</span><div></div></div>
+        <div class="intro-copy reveal"><h2>We turn <span>what if</span><br>into <span>what's next.</span></h2><p>Northstar is a creative digital studio built around one simple belief: the best work happens when clear thinking meets bold creativity. We bring strategy, design, and technology together to help your next big idea take shape.</p><a href="#contact" class="under-link">Tell us what you're imagining <i data-lucide="arrow-up-right"></i></a></div>
+      </div>
+    </section>
+
+    <section class="services-section section" id="services">
+      <div class="container">
+        <div class="section-top reveal"><div><div class="section-label"><span>02 / WHAT WE DO</span></div><h2>Good ideas need<br><span>great execution.</span></h2></div><p>From the first spark to the final detail, we help move your idea forward.</p></div>
+        <div class="service-grid">
+          <article class="service-card reveal"><div class="service-number">01</div><div class="service-icon"><i data-lucide="compass"></i></div><h3>Strategy & direction</h3><p>Find clarity, define your goals, and build a plan that gives your idea a strong foundation.</p><a href="#contact" aria-label="Ask about strategy"><i data-lucide="arrow-up-right"></i></a></article>
+          <article class="service-card featured reveal"><div class="service-number">02</div><div class="service-icon"><i data-lucide="layers"></i></div><h3>Design & identity</h3><p>Create a distinctive visual language and a consistent experience people remember.</p><a href="#contact" aria-label="Ask about design"><i data-lucide="arrow-up-right"></i></a></article>
+          <article class="service-card reveal"><div class="service-number">03</div><div class="service-icon"><i data-lucide="code-2"></i></div><h3>Web experiences</h3><p>Bring everything together with responsive websites that look sharp and work smoothly.</p><a href="#contact" aria-label="Ask about web development"><i data-lucide="arrow-up-right"></i></a></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="statement-section">
+      <div class="container statement-inner reveal"><span class="statement-mark">“</span><h2>Make it simple.<br>Make it useful.<br><em>Make it unforgettable.</em></h2><div class="statement-bottom"><span>THE NORTHSTAR APPROACH</span><span>✳ &nbsp; BUILT FOR WHAT'S NEXT</span></div></div>
+    </section>
+
+    <section class="contact-section section" id="contact">
+      <div class="container contact-grid">
+        <div class="contact-copy reveal"><div class="section-label"><span>03 / GET IN TOUCH</span></div><h2>Have something<br><em>in mind?</em></h2><p>Tell us a little about what you're working on. We'd love to hear your idea and explore how we can help.</p><div class="contact-email"><span class="email-icon"><i data-lucide="mail"></i></span><div><small>DROP US A LINE</small><a href="mailto:hello@example.com">hello@example.com</a></div></div>
+          <div class="socials"><a href="https://www.instagram.com/" aria-label="Instagram" target="_blank" rel="noreferrer"><i data-lucide="instagram"></i></a><a href="https://www.linkedin.com/" aria-label="LinkedIn" target="_blank" rel="noreferrer"><i data-lucide="linkedin"></i></a><a href="https://github.com/" aria-label="GitHub" target="_blank" rel="noreferrer"><i data-lucide="github"></i></a></div>
+        </div>
+        <form class="contact-form reveal" id="contactForm">
+          <div class="form-title"><span>LET'S START A CONVERSATION</span><i data-lucide="send"></i></div>
+          <label for="name">Your name</label><input id="name" name="name" type="text" placeholder="Name" required minlength="2">
+          <label for="email">Email address</label><input id="email" name="email" type="email" placeholder="you@example.com" required>
+          <label for="interest">I'm interested in</label><select id="interest" name="interest"><option>Web design & development</option><option>Branding & identity</option><option>Creative strategy</option><option>Something else</option></select>
+          <label for="message">Tell us about your idea</label><textarea id="message" name="message" rows="4" placeholder="A little about your project..." required minlength="10"></textarea>
+          <button type="submit" class="btn btn-primary send-btn">Send your message <i data-lucide="arrow-up-right"></i></button>
+          <p class="form-note" id="formNote">Your email app will open with your message ready to send.</p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer"><div class="container footer-inner"><a href="#home" class="logo"><span class="logo-icon">N</span> northstar<span class="dot">.</span></a><p>© <span id="year"></span> Northstar Studio. All rights reserved.</p><a class="back-top" href="#home">BACK TO TOP ↑</a></div></footer>
+  <script src="script.js"></script>
+</body>
+</html>
